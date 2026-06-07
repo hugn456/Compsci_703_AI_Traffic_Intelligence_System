@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1050" viewBox="0 0 1800 1050">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#e0f2fe"/>
+    </linearGradient>
+    <linearGradient id="navy" x1="0" x2="1">
+      <stop offset="0%" stop-color="#061a40"/>
+      <stop offset="100%" stop-color="#0f3d6e"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#0f172a" flood-opacity="0.14"/>
+    </filter>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#0f766e" />
+    </marker>
+    <style>
+      .title{font-family:Arial,Helvetica,sans-serif;font-size:54px;font-weight:800;fill:#061a40;letter-spacing:-1px}
+      .subtitle{font-family:Arial,Helvetica,sans-serif;font-size:24px;font-weight:700;fill:#475569}
+      .head{font-family:Arial,Helvetica,sans-serif;font-size:24px;font-weight:800;fill:#061a40}
+      .body{font-family:Arial,Helvetica,sans-serif;font-size:20px;font-weight:650;fill:#334155}
+      .tiny{font-family:Arial,Helvetica,sans-serif;font-size:18px;font-weight:700;fill:#0f766e}
+      .label{font-family:Arial,Helvetica,sans-serif;font-size:18px;font-weight:800;fill:#fff}
+    </style>
+  </defs>
+
+  <rect width="1800" height="1050" fill="url(#bg)"/>
+  <text x="90" y="85" class="title">Current Architecture: Hybrid AI Traffic Intelligence System</text>
+  <text x="92" y="125" class="subtitle">Edge-first detection + scene graph reasoning + context fusion + officer review</text>
+
+  <g filter="url(#shadow)">
+    <rect x="80" y="180" width="270" height="660" rx="28" fill="#fff" stroke="#bfdbfe"/>
+    <rect x="80" y="180" width="270" height="70" rx="28" fill="#0f3d6e"/>
+    <text x="120" y="224" class="label">1. Data Sources</text>
+    <text x="120" y="305" class="head">Traffic cameras</text>
+    <text x="120" y="342" class="body">Live snapshots</text>
+    <text x="120" y="390" class="head">Uploaded videos</text>
+    <text x="120" y="427" class="body">Offline incident review</text>
+    <text x="120" y="475" class="head">Road context</text>
+    <text x="120" y="512" class="body">Location • time • weather</text>
+    <text x="120" y="560" class="head">Event signals</text>
+    <text x="120" y="597" class="body">Tourism peaks • school zones</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="440" y="180" width="310" height="660" rx="28" fill="#fff" stroke="#bae6fd"/>
+    <rect x="440" y="180" width="310" height="70" rx="28" fill="#0e7490"/>
+    <text x="480" y="224" class="label">2. Edge Detection</text>
+    <text x="480" y="305" class="head">Lightweight model</text>
+    <text x="480" y="342" class="body">Fast object detection</text>
+    <text x="480" y="390" class="head">Class filtering</text>
+    <text x="480" y="427" class="body">Cars • motorbikes • buses</text>
+    <text x="480" y="475" class="head">Traffic density</text>
+    <text x="480" y="512" class="body">Busyness and congestion</text>
+    <text x="480" y="560" class="head">Local triage</text>
+    <text x="480" y="597" class="body">Normal scenes stay cheap</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="840" y="180" width="310" height="660" rx="28" fill="#fff" stroke="#a7f3d0"/>
+    <rect x="840" y="180" width="310" height="70" rx="28" fill="#047857"/>
+    <text x="880" y="224" class="label">3. Scene Graph</text>
+    <text x="880" y="305" class="head">Relationship edges</text>
+    <text x="880" y="342" class="body">Who is close to whom?</text>
+    <text x="880" y="390" class="head">Risk patterns</text>
+    <text x="880" y="427" class="body">Vehicle build-up • hazards</text>
+    <text x="880" y="475" class="head">Vulnerable users</text>
+    <text x="880" y="512" class="body">Pedestrians • bikes • animals</text>
+    <text x="880" y="560" class="head">Escalation gate</text>
+    <text x="880" y="597" class="body">Only complex scenes move on</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="1240" y="180" width="310" height="660" rx="28" fill="#fff" stroke="#fed7aa"/>
+    <rect x="1240" y="180" width="310" height="70" rx="28" fill="#c2410c"/>
+    <text x="1280" y="224" class="label">4. AI Reasoning</text>
+    <text x="1280" y="305" class="head">Context fusion</text>
+    <text x="1280" y="342" class="body">Weather • location • events</text>
+    <text x="1280" y="390" class="head">VLM-style analysis</text>
+    <text x="1280" y="427" class="body">Used only for hard cases</text>
+    <text x="1280" y="475" class="head">Incident summary</text>
+    <text x="1280" y="512" class="body">Plain-language emergency report</text>
+    <text x="1280" y="560" class="head">Recommendation</text>
+    <text x="1280" y="597" class="body">Dispatch • check cameras • control</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="1020" y="890" width="610" height="90" rx="28" fill="#061a40"/>
+    <text x="1065" y="928" class="label">5. Officer Review and Action</text>
+    <text x="1065" y="960" class="label" style="font-size:18px;opacity:.86">Screenshot evidence • emergency description • action recommendations • human decision</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="220" y="890" width="610" height="90" rx="28" fill="#fff" stroke="#cbd5e1"/>
+    <text x="265" y="928" class="head">6. Feedback Loop</text>
+    <text x="265" y="960" class="body">Officer outcomes and pilot KPIs improve the rule thresholds and future training data.</text>
+  </g>
+
+  <path d="M350 510 C385 510 405 510 440 510" stroke="#0f766e" stroke-width="6" fill="none" marker-end="url(#arrow)"/>
+  <path d="M750 510 C790 510 800 510 840 510" stroke="#0f766e" stroke-width="6" fill="none" marker-end="url(#arrow)"/>
+  <path d="M1150 510 C1190 510 1200 510 1240 510" stroke="#0f766e" stroke-width="6" fill="none" marker-end="url(#arrow)"/>
+  <path d="M1395 840 C1395 865 1395 865 1395 890" stroke="#0f766e" stroke-width="6" fill="none" marker-end="url(#arrow)"/>
+  <path d="M1020 935 C930 935 920 935 830 935" stroke="#0f766e" stroke-width="6" fill="none" marker-end="url(#arrow)"/>
+  <path d="M525 890 C525 855 525 850 525 840" stroke="#0f766e" stroke-width="6" fill="none" marker-end="url(#arrow)"/>
+
+  <rect x="80" y="930" width="60" height="60" rx="18" fill="#e0f2fe"/>
+  <text x="104" y="970" class="tiny">✓</text>
+  <text x="90" y="1015" class="subtitle">Designed for scalable city deployment: not every frame needs expensive cloud reasoning.</text>
+</svg>
